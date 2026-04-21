@@ -1,0 +1,9 @@
+flask
+flask-limiter
+PyMuPDF
+google-generativeai
+python-dotenv
+requests
+pydash
+werkzeug
+markupsafe
